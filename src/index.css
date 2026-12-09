@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFF8FA;
+    color: #402038;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: #402038;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
